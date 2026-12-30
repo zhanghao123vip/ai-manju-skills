@@ -32,6 +32,12 @@
 
 ## 怎么用
 
+### 在线直接试跑（免本地配置）
+不用复制 20 KB 的 `SKILL.md` 或配置本地目录，直接在浏览器里打开就能试跑：
+
+1. 打开在线入口：[选个题材并输入一句话，在线生成漫剧企划案与分镜提示词](https://socialistic.ai/zh/skill/ai-manju-skills-d7dfc3?utm_source=github&utm_medium=readme&utm_campaign=20261228-trending-ai-skill-authors&utm_content=hyperlink)。
+2. 写一句故事点子（例如"修仙废柴捡到吞噬灵气的残破铜钟"），指明想用的题材，按阶段回复"继续"即可推进后续批次。
+
 ### DeepSeek 等聊天工具
 1. 打开对应题材的 `SKILL.md`，复制全部内容。
 2. 开一个新对话，粘贴发送。
